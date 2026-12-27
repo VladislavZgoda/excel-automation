@@ -5,24 +5,23 @@ description = "Excel parsing"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "fastexcel>=0.18.0",
+    "fastexcel>=0.22.0",
     "natsort>=8.4.0",
     "openpyxl>=3.1.5",
     "pandas>=2.3.3",
     "pandas-stubs>=2.3.2.250926",
-    "polars>=1.35.2",
+    "polars>=2.2.0",
     "pyarrow>=22.0.0",
     "ruff>=0.14.13",
     "textual>=8.2.8",
     "textual-dev>=1.8.0",
-    "textual-fspicker>=1.0.1",
-    "ty>=0.0.13",
-    "types-openpyxl>=3.1.5.20250919",
-    "xlsxwriter>=3.2.9",
+    "textual-fspicker>=1.1.0",
+    "xlsxwriter>=3.3.7",
 ]
 
 [dependency-groups]
 dev = [
-    "ruff>=0.14.4",
-    "ty>=0.0.1a26",
+    "ruff>=0.17.8",
+    "ty>=1.5.0",
+    "types-openpyxl>=3.1.5.20261227",
 ]
