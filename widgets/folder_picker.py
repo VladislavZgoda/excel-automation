@@ -45,8 +45,10 @@ class FolderPicker(Widget):
         ):
             self.query_one(f"#{self.picker_id}-label", Label).update(str(folder_opened))
             self.query_one(f"#{self.picker_id}-btn", Button).variant = "success"
+            self.add_class("file-selected")
             self.post_message(FolderPathSelected(folder_opened, self.picker_id))
 
     def reset(self) -> None:
         self.query_one(f"#{self.picker_id}-label", Label).update("")
         self.query_one(f"#{self.picker_id}-btn", Button).variant = "warning"
+        self.remove_class("file-selected")

@@ -1,22 +1,8 @@
+$control-width: 45;
+
 Sidebar {
     width: 28;
     border-right: solid $accent;
-}
-
-FilePicker,
-FolderPicker {
-    height: auto;
-    margin-left: 1;
-}
-
-FilePicker.file-selected {
-    margin-left: 1;
-    margin-bottom: 1;
-}
-
-ContentSwitcher {
-    width: 1fr;
-    padding: 1 2;
 }
 
 ListItem {
@@ -24,20 +10,42 @@ ListItem {
     margin-right: 1;
 }
 
-Button {
-    margin-top: 1;
-    margin-bottom: 1;
+ContentSwitcher {
+    width: 1fr;
+    padding: 1 2;
 }
 
-.action-btn {
-    width: 29;
-    margin-top: 1;
+ContentSwitcher > Container {
+    overflow-y: auto;
+}
+
+ContentSwitcher > Container > * {
     margin-left: 1;
 }
 
-Select {
-    width: 31;
-    margin-left: 0;
+FilePicker,
+FolderPicker {
+    height: auto;
+}
+
+FilePicker Button,
+FolderPicker Button,
+.action-btn,
+Select,
+Checkbox {
+    width: $control-width;
+}
+
+FilePicker Button,
+FolderPicker Button,
+.action-btn,
+Checkbox {
+    margin-top: 1;
+}
+
+FilePicker.file-selected,
+FolderPicker.file-selected {
+    margin-bottom: 1;
 }
 
 #select-btn {
@@ -45,21 +53,6 @@ Select {
     margin-bottom: 1;
 }
 
-#sims-readings-btn,
-#p2-readings-btn,
-#p2-current-readings-btn,
-#template-folder-btn,
-#reports-folder-btn {
-     width: 45;
-}
-
-#readings-btn,
-#template-btn {
-    width: 35;
-}
-
-#report-btn,
-#process-data-btn,
-#new-readings-btn {
-    width: 42;
+FolderPicker Label {
+    width: $control-width;
 }
