@@ -39,4 +39,4 @@ def _try_round_value(val: float | None) -> float | None:
     if val is None:
         return None
 
-    return round(val, 2)
+    return round(val, 1)

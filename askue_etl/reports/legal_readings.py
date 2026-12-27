@@ -31,7 +31,7 @@ def write_readings_reports(
                 continue
 
             meter_data = meter_readings[serial_number]
-            ws["H" + str_row_number].value = round(meter_data.readings, 2)
+            ws["H" + str_row_number].value = round(meter_data.readings, 1)
             ws["H" + str_row_number].alignment = alignment_value
             ws["D" + str_row_number].value = meter_data.date
             ws["D" + str_row_number].alignment = alignment_date

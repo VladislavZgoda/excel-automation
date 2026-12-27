@@ -69,7 +69,7 @@ def prepare_readings(
         .with_columns(
             # Добавить нумерацию для строк.
             pl.int_range(1, pl.len() + 1).alias("№ п/п"),
-            pl.col("Т1", "Т2", "Т3", "Т сумм").cast(pl.Float64, strict=False).round(2),
+            pl.col("Т1", "Т2", "Т3", "Т сумм").cast(pl.Float64, strict=False).round(1),
             # Добавить 0 к началу серийного номера, если он из 7 цифр.
             pl.col("Номер_ПУ").str.zfill(8),
         )
